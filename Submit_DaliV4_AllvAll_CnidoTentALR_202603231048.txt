@@ -1,0 +1,13 @@
+#!/bin/bash
+
+#SBATCH --time=10-00:00:00
+#SBATCH --mem=10g
+#SBATCH --ntasks=32
+#SBATCH --mail-type=END
+
+
+module load dali
+
+cd /data/NHGRIBaxevanis/pettyja2025/BestFoldseekAndDALIREDO/
+
+dali.pl --matrix --query  DALIV4_DATList.txt --np ${SLURM_NTASKS}

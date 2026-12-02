@@ -1,0 +1,156 @@
+#NEXUS
+begin taxa;
+	dimensions ntax=54;
+	taxlabels
+	315_HydVulg_Alr35-like_dom2[&!color=#cc00ff]
+	517_Podo_Alr38-like_dom2[&!color=#ff3333]
+	518_Podo_Alr19-like_dom2[&!color=#ff3333]
+	519_Podo_Alr30-like_dom2[&!color=#ff3333]
+	521_Podo_Alr12B-like_dom2[&!color=#ff3333]
+	522_Podo_Alr35-like_dom2[&!color=#ff3333]
+	523_Podo_Alr34-like_dom2[&!color=#ff3333]
+	524_Podo_Alr19-like_dom2[&!color=#ff3333]
+	525_Podo_Alr06-like_dom2[&!color=#ff3333]
+	526_Podo_Alr36-like_dom2[&!color=#ff3333]
+	526_Podo_Alr36-like_dom3[&!color=#ff3333]
+	527_Podo_Alr01-like_dom2[&!color=#ff3333]
+	527_Podo_Alr01-like_dom3[&!color=#ff3333]
+	529_Podo_Alr36-like_dom2[&!color=#ff3333]
+	529_Podo_Alr36-like_dom3[&!color=#ff3333]
+	530_Podo_Alr06-like_dom2[&!color=#ff3333]
+	532_Podo_Alr11-like_dom2[&!color=#ff3333]
+	533_Podo_Alr34-like_dom2[&!color=#ff3333]
+	534_Podo_Alr35-like_dom1[&!color=#ff3333]
+	536_Podo_Alr36-like_dom2[&!color=#ff3333]
+	537_Podo_Alr38-like_dom2[&!color=#ff3333]
+	538_Podo_Alr08-like_dom2[&!color=#ff3333]
+	541_Podo_Alr34-like_dom2[&!color=#ff3333]
+	542_Podo_Alr19-like_dom2[&!color=#ff3333]
+	Alr01_D2
+	Alr02_D2
+	Alr02_D3
+	Alr03_D2
+	Alr04_D2
+	Alr06_D2
+	Alr07_D2
+	Alr08_D2a
+	Alr08_D2b
+	Alr09_D2
+	Alr11_D2
+	Alr12A_D2
+	Alr15_D2
+	Alr16_D2
+	Alr18_D2
+	Alr19_D2
+	Alr21_D2
+	Alr23_D2
+	Alr27_D2
+	Alr28_D2
+	Alr29_D2
+	Alr30_D2
+	Alr30_D3
+	Alr31_D2
+	Alr33_D2
+	Alr34_D2
+	Alr35_D2
+	Alr36_D2
+	Alr37_D2
+	Alr38_D2
+;
+end;
+
+begin trees;
+	tree tree_1 = [&R] (541_Podo_Alr34-like_dom2:0.71899,((Alr08_D2b:0.47336,(((Alr08_D2a:0.37149,(Alr07_D2:0.3625,(Alr21_D2:0.36594,Alr16_D2:0.13966)[&label=0]:0.26245)[&label=0]:0.07781)[&label=0]:0.06204,(Alr01_D2:0.37655,(Alr18_D2:0.27212,(Alr23_D2:0.41212,Alr19_D2:0.23248)[&label=0]:0.12468)[&label=0]:0.01385)[&label=0]:0.05156)[&label=0]:0.03638,((524_Podo_Alr19-like_dom2:0.28264,(525_Podo_Alr06-like_dom2:0.56552,(538_Podo_Alr08-like_dom2:0.26451,(530_Podo_Alr06-like_dom2:0.40847,536_Podo_Alr36-like_dom2:0.34423)[&label=0]:0.07374)[&label=0]:0.02928)[&label=0]:0.0336)[&label=0]:0.10119,((Alr06_D2:0.46896,(518_Podo_Alr19-like_dom2:0.2806,Alr04_D2:0.2763)[&label=0]:0.24119)[&label=0]:0.1018,((532_Podo_Alr11-like_dom2:0.5082,Alr36_D2:0.4359)[&label=0]:0.0734,(Alr09_D2:0.08103,(Alr11_D2:0.20313,Alr12A_D2:0.28037)[&label=0]:0.07022)[&label=0]:0.22852)[&label=0]:0.08187)[&label=0]:0.03055)[&label=0]:0.04222)[&label=0]:0.04744)[&label=0]:0.22443,(((522_Podo_Alr35-like_dom2:0.31526,Alr28_D2:0.30764)[&label=0]:0.38689,((Alr30_D3:0.20124,Alr02_D3:0.15366)[&label=0]:0.13554,(526_Podo_Alr36-like_dom3:0.06,(527_Podo_Alr01-like_dom3:0.12574,529_Podo_Alr36-like_dom3:0.08426)[&label=0]:0.07845)[&label=0]:0.30008)[&label=0]:0.43357)[&label=0]:0.11294,((Alr33_D2:0.53742,(Alr37_D2:0.50124,519_Podo_Alr30-like_dom2:0.36476)[&label=0]:0.33918)[&label=0]:0.21957,((Alr35_D2:0.23828,534_Podo_Alr35-like_dom1:0.14332)[&label=0]:0.46398,(((Alr30_D2:0.15722,Alr02_D2:0.04778)[&label=0]:0.32572,(526_Podo_Alr36-like_dom2:0.1556,(529_Podo_Alr36-like_dom2:0.02063,527_Podo_Alr01-like_dom2:0.09647)[&label=0]:0.07715)[&label=0]:0.31556)[&label=0]:0.20804,(315_HydVulg_Alr35-like_dom2:1.14148,(((537_Podo_Alr38-like_dom2:0.20447,Alr38_D2:0.31853)[&label=0]:0.31202,((Alr34_D2:0.46625,533_Podo_Alr34-like_dom2:0.33485)[&label=0]:0.14454,(523_Podo_Alr34-like_dom2:0.27877,Alr03_D2:0.33633)[&label=0]:0.36104)[&label=0]:0.01806)[&label=0]:0.09453,((542_Podo_Alr19-like_dom2:0.42134,521_Podo_Alr12B-like_dom2:0.70846)[&label=0]:0.14275,(517_Podo_Alr38-like_dom2:0.49117,(Alr31_D2:0.77258,(Alr29_D2:0.44375,(Alr27_D2:0.2885,Alr15_D2:0.0)[&label=0]:0.73485)[&label=0]:0.13844)[&label=0]:0.07761)[&label=0]:0.14363)[&label=0]:0.10607)[&label=0]:0.02595)[&label=0]:0.04185)[&label=0]:0.0686)[&label=0]:0.04865)[&label=0]:0.05953)[&label=0]:0.07082)[&label=0]:0.06447)[&label=0,!color=#7f7f7f,!rotate=true];
+end;
+
+begin figtree;
+	set appearance.backgroundColorAttribute="Default";
+	set appearance.backgroundColour=#ffffff;
+	set appearance.branchColorAttribute="User selection";
+	set appearance.branchColorGradient=false;
+	set appearance.branchLineWidth=5.0;
+	set appearance.branchMinLineWidth=0.0;
+	set appearance.branchWidthAttribute="Fixed";
+	set appearance.foregroundColour=#000000;
+	set appearance.hilightingGradient=false;
+	set appearance.selectionColour=#2d3680;
+	set branchLabels.colorAttribute="User selection";
+	set branchLabels.displayAttribute="Branch times";
+	set branchLabels.fontName="sansserif";
+	set branchLabels.fontSize=8;
+	set branchLabels.fontStyle=0;
+	set branchLabels.isShown=false;
+	set branchLabels.significantDigits=4;
+	set layout.expansion=0;
+	set layout.layoutType="RECTILINEAR";
+	set layout.zoom=0;
+	set legend.attribute="label";
+	set legend.fontSize=10.0;
+	set legend.isShown=false;
+	set legend.significantDigits=4;
+	set nodeBars.barWidth=4.0;
+	set nodeBars.displayAttribute=null;
+	set nodeBars.isShown=false;
+	set nodeLabels.colorAttribute="User selection";
+	set nodeLabels.displayAttribute="Node ages";
+	set nodeLabels.fontName="sansserif";
+	set nodeLabels.fontSize=8;
+	set nodeLabels.fontStyle=0;
+	set nodeLabels.isShown=false;
+	set nodeLabels.significantDigits=4;
+	set nodeShapeExternal.colourAttribute="User selection";
+	set nodeShapeExternal.isShown=false;
+	set nodeShapeExternal.minSize=10.0;
+	set nodeShapeExternal.scaleType=Width;
+	set nodeShapeExternal.shapeType=Circle;
+	set nodeShapeExternal.size=4.0;
+	set nodeShapeExternal.sizeAttribute="Fixed";
+	set nodeShapeInternal.colourAttribute="User selection";
+	set nodeShapeInternal.isShown=false;
+	set nodeShapeInternal.minSize=10.0;
+	set nodeShapeInternal.scaleType=Width;
+	set nodeShapeInternal.shapeType=Circle;
+	set nodeShapeInternal.size=4.0;
+	set nodeShapeInternal.sizeAttribute="Fixed";
+	set polarLayout.alignTipLabels=false;
+	set polarLayout.angularRange=0;
+	set polarLayout.rootAngle=0;
+	set polarLayout.rootLength=100;
+	set polarLayout.showRoot=true;
+	set radialLayout.spread=0.0;
+	set rectilinearLayout.alignTipLabels=false;
+	set rectilinearLayout.curvature=0;
+	set rectilinearLayout.rootLength=100;
+	set scale.offsetAge=0.0;
+	set scale.rootAge=1.0;
+	set scale.scaleFactor=1.0;
+	set scale.scaleRoot=false;
+	set scaleAxis.automaticScale=true;
+	set scaleAxis.fontSize=8.0;
+	set scaleAxis.isShown=false;
+	set scaleAxis.lineWidth=1.0;
+	set scaleAxis.majorTicks=1.0;
+	set scaleAxis.minorTicks=0.5;
+	set scaleAxis.origin=0.0;
+	set scaleAxis.reverseAxis=false;
+	set scaleAxis.showGrid=true;
+	set scaleBar.automaticScale=true;
+	set scaleBar.fontSize=10.0;
+	set scaleBar.isShown=false;
+	set scaleBar.lineWidth=1.0;
+	set scaleBar.scaleRange=0.2;
+	set tipLabels.colorAttribute="User selection";
+	set tipLabels.displayAttribute="Names";
+	set tipLabels.fontName="sansserif";
+	set tipLabels.fontSize=11;
+	set tipLabels.fontStyle=0;
+	set tipLabels.isShown=true;
+	set tipLabels.significantDigits=4;
+	set trees.order=false;
+	set trees.orderType="increasing";
+	set trees.rooting=false;
+	set trees.rootingType="User Selection";
+	set trees.transform=false;
+	set trees.transformType="cladogram";
+end;
+
