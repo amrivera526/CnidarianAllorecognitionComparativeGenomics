@@ -20,5 +20,7 @@ Visualize Synteny (PostProcessDALIALRForSynteny.ipynb):
 This is a python based jupyter notebook.
 It assigns ALR names to tentative ALR homologs in other Cnidarian species
 
-
 Important Data and Output:
+Full Protein-structure Based Phylogeny constructed with figtree (ALRTreeUneditedNewick.tree). These tree labels included internal numbers for organizational purposes.
+This tree contains IG-like domains from tentative ALRs and published Hydractinia ALRs.
+Subtrees of specific domain types (CnidoALRVSetTree_202612.tree, CnidoALRISetTree_202612.tree, CnidoALRFN3SetTree_202612.tree)
