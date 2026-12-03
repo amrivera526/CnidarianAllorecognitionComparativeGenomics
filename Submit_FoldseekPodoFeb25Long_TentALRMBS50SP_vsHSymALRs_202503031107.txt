@@ -1,0 +1,23 @@
+#!/bin/bash
+#SBATCH --time=1-00:00:00
+#SBATCH --mem=12g
+#SBATCH --cpus-per-task=6
+#SBATCH --mail-type=END
+#SBATCH --gres=lscratch:20
+
+
+
+cd ~
+cd ../../data/riveraam/HydrozoanDeepDive/Podo/
+
+module load foldseek
+
+
+
+foldseek search -s 9.5 -a --threads $SLURM_CPUS_PER_TASK Podo25Long_MBS50SP_FSDB /data/riveraam/HSymALRsD123FoldSeekDB PodoFeb25LongMBS50S_vsHSymALR_alnDB /lscratch/$SLURM_JOB_ID/tmp
+
+foldseek convertalis --threads $SLURM_CPUS_PER_TASK Podo25Long_MBS50SP_FSDB /data/riveraam/HSymALRsD123FoldSeekDB PodoFeb25LongMBS50S_vsHSymALR_alnDB PodoFeb25LongMBS50S_vsHSymALR_alnDB_aln.tsv
+foldseek aln2tmscore --threads $SLURM_CPUS_PER_TASK Podo25Long_MBS50SP_FSDB /data/riveraam/HSymALRsD123FoldSeekDB PodoFeb25LongMBS50S_vsHSymALR_alnDB PodoFeb25LongMBS50S_vsHSymALR_alntmDB
+foldseek createtsv --threads $SLURM_CPUS_PER_TASK Podo25Long_MBS50SP_FSDB /data/riveraam/HSymALRsD123FoldSeekDB PodoFeb25LongMBS50S_vsHSymALR_alntmDB PodoFeb25LongMBS50S_vsHSymALR_alntmDB_202503031106.tsv
+
+
