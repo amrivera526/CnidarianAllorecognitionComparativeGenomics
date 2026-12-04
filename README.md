@@ -1,4 +1,4 @@
-# CnidarianAllorecognitionComparativeGenomics
+# Cnidarian Allorecognition Comparative Genomics
 
 I am including sample code that explains multiple key steps in the analysis:
 
